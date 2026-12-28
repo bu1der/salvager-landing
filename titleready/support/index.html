@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TitleReady Support</title>
+<meta name="description" content="Help and contact for the TitleReady app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2540;
+    --navy-dark: #0f1828;
+    --red: #c8102e;
+    --cream: #f7f5f0;
+    --gray-text: #4a4a4a;
+    --border: #d4d2cc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: var(--navy-dark);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  h1, h2 { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.02em; line-height: 1.1; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--navy);
+    border-bottom: 3px solid var(--red);
+    padding: 16px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--cream);
+    letter-spacing: 0.05em;
+    text-decoration: none;
+  }
+  .logo span { color: var(--red); }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--red); }
+
+  /* PAGE HEADER */
+  .page-header {
+    background: var(--navy);
+    padding: 60px 32px 48px;
+    border-bottom: 3px solid var(--red);
+  }
+  .page-header h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+  .page-header h1 span { color: var(--red); }
+  .page-header p {
+    color: rgba(247,245,240,0.75);
+    font-size: 15px;
+  }
+
+  /* CONTENT */
+  .content {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 60px 32px 80px;
+    background: white;
+  }
+
+  .updated {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 32px;
+    font-style: italic;
+  }
+
+  h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 32px 0 10px;
+    letter-spacing: 0;
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--gray-text);
+    margin-bottom: 16px;
+    line-height: 1.7;
+  }
+
+  ul {
+    margin: 0 0 20px 24px;
+    color: var(--gray-text);
+  }
+  ul li {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 8px;
+  }
+
+  /* SMS highlight box */
+  .sms-box {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 24px 28px;
+    margin: 20px 0 24px;
+    border-left: 4px solid var(--red);
+  }
+  .sms-box p {
+    color: rgba(247,245,240,0.9);
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 0;
+  }
+  .sms-box strong { color: var(--red); }
+  .sms-box a { color: var(--red); }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy-dark);
+    color: var(--cream);
+    padding: 40px 32px 24px;
+  }
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: space-between;
+  }
+  footer h4 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.1em;
+    color: var(--red);
+    margin-bottom: 12px;
+  }
+  footer a {
+    color: var(--cream);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+  }
+  footer a:hover { opacity: 1; }
+  footer p { font-size: 14px; opacity: 0.8; margin-bottom: 6px; }
+  .copyright {
+    max-width: 1100px;
+    margin: 28px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    font-size: 13px;
+    opacity: 0.7;
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { gap: 16px; }
+    .nav-links a { font-size: 12px; }
+    .content { padding: 40px 20px 60px; }
+    .page-header { padding: 40px 20px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/titleready/support/" class="logo">TITLE<span>READY</span></a>
+  <div class="nav-links">
+    <a href="/titleready/support/">Support</a>
+    <a href="/titleready/privacy/">Privacy</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <h1><span>TitleReady</span> Support</h1>
+  <p>Help with the TitleReady app.</p>
+</div>
+
+<div class="content">
+  <h3>Need help?</h3>
+  <p>Email us at <a href="mailto:bids@salvager.bid">bids@salvager.bid</a> with "TitleReady" in the subject. We usually reply within 1 business day.</p>
+  <p>When you write, please include:</p>
+  <ul>
+    <li>the email address of your TitleReady account</li>
+    <li>your phone model</li>
+    <li>what you were doing when the problem happened (a screenshot helps)</li>
+  </ul>
+  <p>Please do not send title photos or vehicle numbers by email unless we ask for them.</p>
+
+  <h3>What is TitleReady?</h3>
+  <p>TitleReady helps car dealers check vehicle titles before they go to the DMV. You take a photo of a title, and the app shows what needs fixing, marked on the photo.</p>
+
+  <h3>Which states are supported?</h3>
+  <p>Colorado and Wyoming titles.</p>
+
+  <h3>Is TitleReady legal advice or a DMV decision?</h3>
+  <p>No. TitleReady is a checking tool. The DMV makes the final decision on every title.</p>
+
+  <h3>How do I delete a scan?</h3>
+  <p>Open the scan in the app and delete it. Its photos and its result are removed right away.</p>
+
+  <h3>How do I delete my account?</h3>
+  <p>Email <a href="mailto:bids@salvager.bid">bids@salvager.bid</a> from your account email with the subject "Delete my TitleReady account". We delete your account and all saved results within 30 days and confirm by email.</p>
+
+</div>
+
+<footer style="text-align:center;padding:32px;color:#4a4a4a;font-size:14px;">&copy; 2026 Carsmart Inc. All rights reserved. TitleReady is a product of Carsmart Inc.</footer>
+</body>
+</html>
